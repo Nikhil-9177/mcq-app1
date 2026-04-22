@@ -1,0 +1,13 @@
+target/
+*.class
+*.jar
+*.war
+*.ear
+logs/
+*.log
+.mvn/
+src/main/resources/application-prod.properties
+src/main/resources/application-local.properties
+.idea/
+*.iml
+.DS_Store
